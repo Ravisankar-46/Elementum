@@ -1,0 +1,135 @@
+.services-section {
+  position: relative;
+  padding: 80px 0;
+  overflow: hidden;
+}
+
+.services-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.services-title {
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  margin-bottom: 60px;
+}
+
+.services-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.service-item {
+  position: relative;
+  padding: 32px 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.service-line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--border-gray);
+  transition: background 0.3s ease;
+}
+
+.service-item:first-child::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--border-gray);
+}
+
+.service-item.hovered .service-line,
+.service-item.hovered::before {
+  background: var(--primary-black);
+}
+
+.service-category {
+  font-size: 14px;
+  color: var(--text-gray);
+  margin-bottom: 8px;
+  max-width: 200px;
+}
+
+.service-title-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.service-title {
+  font-size: clamp(20px, 3vw, 32px);
+  font-weight: 500;
+  letter-spacing: -0.3px;
+  transition: transform 0.3s ease;
+}
+
+.service-arrow {
+  font-size: 24px;
+  color: var(--text-gray);
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.service-item.hovered .service-title {
+  transform: translateX(10px);
+}
+
+.service-item.hovered .service-arrow {
+  color: var(--primary-black);
+  transform: translateX(5px);
+}
+
+/* Decorative */
+.services-decoration {
+  position: absolute;
+  right: 5%;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.deco-circle {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  border-radius: 50%;
+  position: absolute;
+  top: -30px;
+  right: 60px;
+}
+
+.deco-abstract {
+  width: 80px;
+  height: 80px;
+  opacity: 0.9;
+}
+
+.deco-abstract svg {
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-width: 768px) {
+  .services-decoration {
+    display: none;
+  }
+  
+  .service-category {
+    max-width: 150px;
+    font-size: 12px;
+  }
+}

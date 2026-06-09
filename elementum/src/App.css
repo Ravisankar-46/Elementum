@@ -1,0 +1,34 @@
+.app {
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Decorative curved lines */
+.decorative-line {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1;
+}
